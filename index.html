@@ -150,11 +150,15 @@
       bottom: 0;
       background: #0f172a;
       border-top: 2px solid var(--border);
-      padding: 10px 12px;
+      padding: 10px 10px;
       display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 8px;
       z-index: 50;
+    }
+    .mobile-bar .btn {
+      padding: 10px 8px;
+      font-size: 0.9rem;
     }
     @media (min-width: 768px) {
       body { padding-bottom: 24px; }
@@ -195,7 +199,7 @@
             <path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/>
           </svg>
         </div>
-        <h1>Chaveiro Central - Indaiatuba <span style="color: var(--whatsapp); text-shadow: 0 0 12px rgba(34, 197, 94, 0.35);">24 Horas</span> <br> Atendimento Rápido</h1>
+        <h1>Chaveiro Central - Indaiatuba <span style="color: var(--whatsapp); text-shadow: none;">24 Horas</span> <br> Atendimento Rápido</h1>
       </div>
       <p class="hero-subtitle">Abertura de portas, chaves codificadas, cópias e troca de fechaduras com segurança.</p>
       <div class="cta-row">
@@ -220,6 +224,9 @@
       <p><strong>Horário:</strong> Segunda a domingo, inclusive emergências</p>
       <p><strong>Telefone / WhatsApp:</strong> (19) 99741-6088</p>
       <p><strong>Telefone Fixo:</strong> (19) 3834-2350</p>
+      <div class="cta-row">
+        <a class="btn btn-call" href="https://www.google.com/maps/search/?api=1&query=Rua+Candel%C3%A1ria%2C+976+-+Centro%2C+Indaiatuba+-+SP" target="_blank" rel="noopener">Ir Agora</a>
+      </div>
     </section>
 
     <section id="avaliacoes">
@@ -258,6 +265,7 @@
   <div class="mobile-bar">
     <a class="btn btn-whatsapp" href="https://wa.me/5519997416088?text=Ol%C3%A1%2C%20preciso%20de%20um%20chaveiro!" target="_blank" rel="noopener">WhatsApp</a>
     <a class="btn btn-call" href="tel:+551938342350">Ligar Agora</a>
+    <a class="btn btn-call" href="https://www.google.com/maps/search/?api=1&query=Rua+Candel%C3%A1ria%2C+976+-+Centro%2C+Indaiatuba+-+SP" target="_blank" rel="noopener">Ir Agora</a>
   </div>
 
   <script type="module">
