@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chaveiro Central em Indaiatuba | Atendimento Rápido e 24 Horas</title>
+  <meta name="description" content="Precisa de chaveiro em Indaiatuba? Abertura de portas, chaves automotivas, cópias e troca de fechaduras. Atendimento rápido e seguro." />
+  <meta name="theme-color" content="#0f172a" />
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #f59e0b;
+      --whatsapp: #22c55e;
+      --ok: #22c55e;
+      --border: #334155;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-bottom: 84px;
+    }
+    .container { max-width: 920px; margin: 0 auto; padding: 16px; }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px 20px;
+      margin-bottom: 20px;
+    }
+    h1 { margin: 0 0 8px; font-size: clamp(1.55rem, 5vw, 2.1rem); line-height: 1.2; }
+    h2 { margin: 0 0 14px; font-size: 1.35rem; }
+    .muted { color: var(--muted); }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 48px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1rem;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-primary { background: var(--accent); color: #0f172a; }
+    .btn-whatsapp { background: var(--whatsapp); color: #052e16; }
+    .btn-secondary { background: transparent; color: var(--text); border: 1px solid var(--border); }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      margin-bottom: 20px;
+    }
+    .services-list { margin: 0; padding-left: 18px; }
+    .services-list li { margin-bottom: 8px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .review-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 16px;
+    }
+    .stars { color: var(--accent); font-weight: 700; margin-bottom: 6px; font-size: 1.05rem; }
+    label { display: block; margin: 14px 0 6px; font-weight: 600; font-size: 0.95rem; }
+    input, textarea, select {
+      width: 100%;
+      min-height: 46px;
+      padding: 10px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 16px;
+    }
+    textarea { min-height: 110px; resize: vertical; }
+    .msg { margin-top: 12px; font-weight: 600; font-size: 0.95rem; }
+    .msg.ok { color: var(--ok); }
+    .msg.err { color: #f87171; }
+    .mobile-bar {
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: rgba(15, 23, 42, 0.95);
+      backdrop-filter: blur(8px);
+      border-top: 1px solid var(--border);
+      padding: 10px 12px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      z-index: 50;
+    }
+    @media (min-width: 768px) {
+      body { padding-bottom: 24px; }
+      .container { padding: 24px; }
+      .mobile-bar { display: none; }
+    }
+    @media (max-width: 600px) {
+      .cta-row .btn { width: 100%; }
+    }
+  </style>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Locksmith",
+      "name": "Chaveiro Central",
+      "telephone": "+55-19-3834-2350",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Rua Candelária, 976 — Centro",
+        "addressLocality": "Indaiatuba",
+        "addressRegion": "SP",
+        "addressCountry": "BR"
+      },
+      "openingHours": "Mo-Su 00:00-23:59",
+      "areaServed": "Indaiatuba e região"
+    }
+  </script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Chaveiro Central em Indaiatuba — Atendimento Rápido</h1>
+      <p class="muted">Abertura de portas, chaves codificadas, cópias e troca de fechaduras com segurança.</p>
+      <div class="cta-row">
+        <a class="btn btn-whatsapp" href="https://wa.me/5519997416088?text=Ol%C3%A1%2C%20preciso%20de%20um%20chaveiro!" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+        <a class="btn btn-secondary" href="tel:+551938342350">Ligar Agora</a>
+      </div>
+    </header>
+
+    <section id="servicos">
+      <h2>Principais Serviços</h2>
+      <ul class="services-list">
+        <li><strong>Abertura emergencial:</strong> residências, apartamentos, portões e automóveis.</li>
+        <li><strong>Chaves automotivas:</strong> cópias e programação de chaves codificadas.</li>
+        <li><strong>Fechaduras e segredos:</strong> instalação, troca de segredo e manutenção.</li>
+        <li><strong>Cópias em geral:</strong> chaves simples, tetra e multiponto.</li>
+      </ul>
+    </section>
+
+    <section id="contato">
+      <h2>Informações de Contato</h2>
+      <p><strong>Endereço:</strong> Rua Candelária, 976 — Centro, Indaiatuba - SP</p>
+      <p><strong>Horário:</strong> Segunda a domingo, inclusive emergências</p>
+      <p><strong>Telefone / WhatsApp:</strong> (19) 99741-6088</p>
+      <p><strong>Telefone Fixo:</strong> (19) 3834-2350</p>
+    </section>
+
+    <section id="avaliacoes">
+      <h2>Avaliações de Clientes</h2>
+      <div id="lista-avaliacoes" class="grid">
+        <p class="muted">Carregando avaliações...</p>
+      </div>
+    </section>
+
+    <section id="enviar-avaliacao">
+      <h2>Deixar uma Avaliação</h2>
+      <form id="form-avaliacao">
+        <label for="nome">Seu nome</label>
+        <input id="nome" name="nome" type="text" required maxlength="80" placeholder="Ex.: Mariana Silva" />
+
+        <label for="estrelas">Quantidade de estrelas</label>
+        <select id="estrelas" name="estrelas" required>
+          <option value="5">★★★★★ (5 estrelas)</option>
+          <option value="4">★★★★☆ (4 estrelas)</option>
+          <option value="3">★★★☆☆ (3 estrelas)</option>
+          <option value="2">★★☆☆☆ (2 estrelas)</option>
+          <option value="1">★☆☆☆☆ (1 estrela)</option>
+        </select>
+
+        <label for="comentario">Comentário</label>
+        <textarea id="comentario" name="comentario" rows="4" required maxlength="500" placeholder="Conte como foi o atendimento..."></textarea>
+
+        <div class="cta-row">
+          <button class="btn btn-primary" type="submit">Enviar Avaliação</button>
+        </div>
+        <p id="status-msg" class="msg" aria-live="polite"></p>
+      </form>
+    </section>
+  </div>
+
+  <div class="mobile-bar">
+    <a class="btn btn-whatsapp" href="https://wa.me/5519997416088?text=Ol%C3%A1%2C%20preciso%20de%20um%20chaveiro!" target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn btn-primary" href="tel:+551938342350">Ligar Agora</a>
+  </div>
+
+  <script type="module">
+    import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
+
+    const SUPABASE_URL = 'https://fpfzmtimsdvzvdrqsjwi.supabase.co';
+    const SUPABASE_KEY = 'sb_publishable_3-1BWbTnEfivox9LNzCp3A_UTtd3v7C';
+
+    const supabase = createClient(SUPABASE_URL, SUPABASE_KEY);
+    const listaEl = document.getElementById('lista-avaliacoes');
+    const formEl = document.getElementById('form-avaliacao');
+    const statusEl = document.getElementById('status-msg');
+
+    function escaparTexto(texto) {
+      const div = document.createElement('div');
+      div.textContent = texto;
+      return div.innerHTML;
+    }
+
+    async function carregarAvaliacoes() {
+      const { data, error } = await supabase
+        .from('avaliacoes')
+        .select('nome, estrelas, comentario, criado_em')
+        .eq('aprovado', true)
+        .order('criado_em', { ascending: false });
+
+      if (error) {
+        listaEl.innerHTML = '<p class="muted">Não foi possível carregar as avaliações agora.</p>';
+        return;
+      }
+
+      if (!data || data.length === 0) {
+        listaEl.innerHTML = '<p class="muted">Ainda não há avaliações aprovadas para exibir.</p>';
+        return;
+      }
+
+      listaEl.innerHTML = data.map((item) => {
+        const cheias = '★'.repeat(item.estrelas);
+        const vazias = '☆'.repeat(5 - item.estrelas);
+        return `
+          <article class="review-card">
+            <div class="stars">${cheias}${vazias} (${item.estrelas}/5)</div>
+            <strong>${escaparTexto(item.nome)}</strong>
+            <p class="muted">${escaparTexto(item.comentario)}</p>
+          </article>
+        `;
+      }).join('');
+    }
+
+    formEl.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      statusEl.className = 'msg';
+      statusEl.textContent = 'Enviando...';
+
+      const nome = document.getElementById('nome').value.trim();
+      const estrelas = Number(document.getElementById('estrelas').value);
+      const comentario = document.getElementById('comentario').value.trim();
+
+      const { error } = await supabase
+        .from('avaliacoes')
+        .insert([{ nome, estrelas, comentario, aprovado: false }]);
+
+      if (error) {
+        statusEl.className = 'msg err';
+        statusEl.textContent = 'Não foi possível enviar a avaliação. Tente novamente em instantes.';
+        return;
+      }
+
+      formEl.reset();
+      statusEl.className = 'msg ok';
+      statusEl.textContent = 'Obrigado! Sua avaliação foi recebida e será lida por questões de segurança antes de aparecer no site.';
+    });
+
+    carregarAvaliacoes();
+  </script>
+</body>
+</html>
