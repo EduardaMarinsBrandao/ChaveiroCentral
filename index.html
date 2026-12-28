@@ -11,9 +11,10 @@
       --bg: #0f172a;
       --card: #1e293b;
       --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #f59e0b;
+      --muted: #cbd5e1;
+      --accent: #FFD000;
       --whatsapp: #22c55e;
+      --danger: #dc2626;
       --ok: #22c55e;
       --border: #334155;
     }
@@ -34,8 +35,52 @@
       padding: 24px 20px;
       margin-bottom: 20px;
     }
-    h1 { margin: 0 0 8px; font-size: clamp(1.55rem, 5vw, 2.1rem); line-height: 1.2; }
-    h2 { margin: 0 0 14px; font-size: 1.35rem; }
+    .brand-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 12px;
+    }
+    .logo-slot {
+      width: 68px;
+      height: 68px;
+      min-width: 68px;
+      border-radius: 14px;
+      background: #0f172a;
+      border: 2px solid var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .logo-slot svg {
+      width: 38px;
+      height: 38px;
+      fill: var(--accent);
+    }
+    .logo-slot img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    h1 {
+      margin: 0;
+      font-size: clamp(1.45rem, 4.8vw, 2.05rem);
+      line-height: 1.2;
+      color: var(--accent);
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 1.35rem;
+      color: var(--accent);
+    }
+    .hero-subtitle {
+      color: #ffffff;
+      font-size: 1.08rem;
+      font-weight: 500;
+      margin: 0 0 8px;
+      line-height: 1.45;
+    }
     .muted { color: var(--muted); }
     .cta-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 18px; }
     .btn {
@@ -53,7 +98,7 @@
     }
     .btn-primary { background: var(--accent); color: #0f172a; }
     .btn-whatsapp { background: var(--whatsapp); color: #052e16; }
-    .btn-secondary { background: transparent; color: var(--text); border: 1px solid var(--border); }
+    .btn-call { background: var(--danger); color: #ffffff; }
     section {
       background: var(--card);
       border: 1px solid var(--border);
@@ -83,6 +128,11 @@
       font-family: inherit;
       font-size: 16px;
     }
+    select#estrelas option.destaque-5 {
+      background-color: #FFD000;
+      color: #0f172a;
+      font-weight: 800;
+    }
     textarea { min-height: 110px; resize: vertical; }
     .msg { margin-top: 12px; font-weight: 600; font-size: 0.95rem; }
     .msg.ok { color: var(--ok); }
@@ -92,9 +142,8 @@
       left: 0;
       right: 0;
       bottom: 0;
-      background: rgba(15, 23, 42, 0.95);
-      backdrop-filter: blur(8px);
-      border-top: 1px solid var(--border);
+      background: #0f172a;
+      border-top: 2px solid var(--border);
       padding: 10px 12px;
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -107,6 +156,8 @@
       .mobile-bar { display: none; }
     }
     @media (max-width: 600px) {
+      .brand-header { flex-direction: column; text-align: center; }
+      .hero-subtitle { text-align: center; }
       .cta-row .btn { width: 100%; }
     }
   </style>
@@ -131,11 +182,19 @@
 <body>
   <div class="container">
     <header>
-      <h1>Chaveiro Central em Indaiatuba — Atendimento Rápido</h1>
-      <p class="muted">Abertura de portas, chaves codificadas, cópias e troca de fechaduras com segurança.</p>
+      <div class="brand-header">
+        <!-- ESPAÇO DA LOGO: quando tiver sua imagem, substitua o <svg> abaixo por <img src="logo.png" alt="Logo Chaveiro Central"> -->
+        <div class="logo-slot" aria-label="Logo Chaveiro Central">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12.65 10C11.83 7.67 9.61 6 7 6c-3.31 0-6 2.69-6 6s2.69 6 6 6c2.61 0 4.83-1.67 5.65-4H17v4h4v-4h2v-4H12.65zM7 14c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2-.9 2-2 2z"/>
+          </svg>
+        </div>
+        <h1>Chaveiro Central em Indaiatuba — Atendimento Rápido</h1>
+      </div>
+      <p class="hero-subtitle">Abertura de portas, chaves codificadas, cópias e troca de fechaduras com segurança.</p>
       <div class="cta-row">
         <a class="btn btn-whatsapp" href="https://wa.me/5519997416088?text=Ol%C3%A1%2C%20preciso%20de%20um%20chaveiro!" target="_blank" rel="noopener">Chamar no WhatsApp</a>
-        <a class="btn btn-secondary" href="tel:+551938342350">Ligar Agora</a>
+        <a class="btn btn-call" href="tel:+551938342350">Ligar Agora</a>
       </div>
     </header>
 
@@ -172,7 +231,7 @@
 
         <label for="estrelas">Quantidade de estrelas</label>
         <select id="estrelas" name="estrelas" required>
-          <option value="5">★★★★★ (5 estrelas)</option>
+          <option class="destaque-5" value="5" selected>★★★★★ (5 estrelas)</option>
           <option value="4">★★★★☆ (4 estrelas)</option>
           <option value="3">★★★☆☆ (3 estrelas)</option>
           <option value="2">★★☆☆☆ (2 estrelas)</option>
@@ -192,7 +251,7 @@
 
   <div class="mobile-bar">
     <a class="btn btn-whatsapp" href="https://wa.me/5519997416088?text=Ol%C3%A1%2C%20preciso%20de%20um%20chaveiro!" target="_blank" rel="noopener">WhatsApp</a>
-    <a class="btn btn-primary" href="tel:+551938342350">Ligar Agora</a>
+    <a class="btn btn-call" href="tel:+551938342350">Ligar Agora</a>
   </div>
 
   <script type="module">
@@ -263,7 +322,7 @@
 
       formEl.reset();
       statusEl.className = 'msg ok';
-      statusEl.textContent = 'Obrigado! Sua avaliação foi recebida e será lida por questões de segurança antes de aparecer no site.';
+      statusEl.textContent = 'Obrigado pela sua avaliação!';
     });
 
     carregarAvaliacoes();
